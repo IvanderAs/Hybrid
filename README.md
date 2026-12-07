@@ -6,6 +6,11 @@
 
 3. Theme: Finance
 
+Tryout email and password:
+dazm@gmail.com
+123456
+
+
 4. Screenshot:
    <img width="1700" height="1022" alt="image" src="https://github.com/user-attachments/assets/766e075f-e478-4a38-b8fe-a756606438b1" />
    <img width="1681" height="1016" alt="image" src="https://github.com/user-attachments/assets/fd79c102-5613-4d5f-a542-3cc6daddd34b" />
